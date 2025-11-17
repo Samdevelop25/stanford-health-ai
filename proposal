@@ -1,0 +1,71 @@
+Research Proposal
+AI-Powered Multimodal Personal Health Assistant for Early Risk Detection
+Prepared by: Samat Zholdassov
+Intended Advisor: Professor Nigam Shah, Stanford BMIR
+________________________________________
+1. Introduction
+Early detection of mental and physical health risks remains a major challenge in modern healthcare. Traditional clinical evaluations depend on episodic patient visits and retrospective self-reporting, creating diagnostic delays and limiting early intervention. Recent advances in multimodal machine learning—combined with widespread availability of wearable devices and mobile interaction data—provide an opportunity to continuously monitor subtle changes in behavior, physiology, and communication.
+This proposal aims to develop an AI-powered personal health assistant that integrates speech, text, behavioral metrics, and wearable biometrics to identify early signs of depression, chronic stress, sleep disturbances, and cardiometabolic risk.
+This research aligns closely with the work of Professor Nigam Shah, particularly in operationalizing AI for clinical decision support, multimodal learning from biomedical data, and building real-world evidence pipelines for precision health.
+________________________________________
+2. Research Goal
+To design and evaluate a multimodal machine learning system capable of:
+•	Detecting early warning signals of mental health decline
+•	Identifying physiological risk trends (e.g., cardiovascular stress)
+•	Integrating passive data streams to create personalized health profiles
+•	Providing interpretable insights that complement clinical workflows
+________________________________________
+3. Data Modalities
+1. Speech Signals
+•	Prosody (pitch, intensity, jitter)
+•	Tempo, pauses, hesitations
+•	Emotional tone and stress indicators
+2. Text Inputs
+•	Journaling, chat, notes
+•	Sentiment and semantic embeddings
+•	Cognitive distortions, mood patterns
+3. Behavioral Digital Biomarkers
+•	Typing cadence
+•	Phone usage variability
+•	Routine stability (circadian rhythm from activity)
+4. Wearable Data
+•	Heart rate / HRV
+•	Sleep duration and quality
+•	Activity levels and variability
+________________________________________
+4. Methodology
+Phase 1 — Data Engineering & Multimodal Pipeline
+•	Build unified ETL for speech, text, wearable, and behavioral data
+•	Apply self-supervised models (wav2vec2, BERT, TimesNet, TCN)
+•	Construct multimodal fusion architecture (late fusion + cross-attention)
+Phase 2 — Model Development & Training
+•	Train models on public datasets (WESAD, DAIC-WOZ, PhysioNet, MIMIC subsets)
+•	Synthetic augmentation for speech/text
+•	Analyze cross-modal interactions
+Phase 3 — Prototyping Personal Health Assistant
+•	Web/mobile interface (React + FastAPI backend)
+•	Real-time inference
+•	Personalized dashboards
+Phase 4 — Evaluation
+•	Compare performance against single-modality models
+•	Clinical relevance scoring
+•	Bias, fairness, and generalizability testing
+________________________________________
+5. Expected Outcomes
+•	A novel multimodal model for early risk detection
+•	Prototype for real-time personal health assistant
+•	Potential submission to venues such as AMIA, AAAI Health, or NeurIPS ML4H
+•	Foundational research for future Stanford MS/PhD work under Professor Shah
+________________________________________
+6. Why Stanford & Professor Shah
+This work aligns precisely with Stanford BMIR’s mission to create a scalable learning health system powered by real-world data. Professor Shah’s expertise in clinical AI, EHR modeling, and risk prediction provides an ideal research environment.
+________________________________________
+7. My Qualifications
+•	7+ years in data engineering + ML modeling
+•	Expert in Python (Pandas, NumPy, Scikit-Learn, PySpark), SQL, cloud data (BigQuery, Snowflake)
+•	ETL design, multimodal pipelines, and full-stack ML tools (FastAPI, React)
+•	Experience building predictive systems and analytics platforms
+________________________________________
+8. Request
+I am seeking guidance, feedback, and potential mentorship from Professor Shah to develop this project as a preparatory research collaboration before applying to Stanford’s graduate programs.
+
